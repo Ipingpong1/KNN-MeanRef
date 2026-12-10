@@ -1,0 +1,37 @@
+detector thresholds a90 and threshold efficiency (95% bootstrap CI)
+
+[spike] ideal a90 = 1.334  (grid 0.80..6.00)
+   sdiff         a90   1.689  eff 0.624 [0.538,0.724]
+   knn_raw       a90   1.951  eff 0.467 [0.413,0.548]
+   knn_znorm     a90   2.186  eff 0.372 [0.317,0.430]
+   knn_selfjoin  a90   1.955  eff 0.465 [0.411,0.544]
+   movvar        a90   3.584  eff 0.139 [0.116,0.162]
+
+[level] ideal a90 = 0.156  (grid 0.08..1.60)
+   sdiff         a90   0.715  eff 0.047 [0.041,0.054]
+   knn_raw       a90   0.304  eff 0.262 [0.232,0.298]
+   knn_znorm     a90   0.517  eff 0.090 [0.074,0.103]
+   knn_selfjoin  a90   0.305  eff 0.259 [0.231,0.298]
+   movvar        a90   0.412  eff 0.143 [0.117,0.195]
+
+[variance] ideal a90 = 1.232  (grid 1.10..4.00)
+   sdiff         a90   1.646  eff 0.129 [0.100,0.187]
+   knn_raw       a90   1.279  eff 0.687 [0.605,0.865]
+   knn_znorm     a90   1.354  eff 0.427 [0.322,0.559]
+   knn_selfjoin  a90   1.284  eff 0.666 [0.587,0.845]
+   movvar        a90   1.741  eff 0.098 [0.067,0.153]
+
+[shape] ideal a90 = 0.140  (grid 0.08..1.20)
+   sdiff         a90   0.555  eff 0.064 [0.053,0.074]
+   knn_raw       a90   0.301  eff 0.216 [0.180,0.250]
+   knn_znorm     a90   0.255  eff 0.303 [0.250,0.357]
+   knn_selfjoin  a90   0.301  eff 0.216 [0.180,0.247]
+   movvar        a90   0.351  eff 0.159 [0.126,0.204]
+
+== Rule: z-norm vs raw kNN efficiency ratio ==
+spike     eff_znorm/eff_raw = 0.796 CI [0.690,0.858]
+level     eff_znorm/eff_raw = 0.345 CI [0.285,0.388]
+variance  eff_znorm/eff_raw = 0.623 CI [0.452,0.731]
+shape     eff_znorm/eff_raw = 1.402 CI [1.264,1.642]
+amplitude types with ratio < 0.5 (upper CI): 1 | shape ratio >= 0.7: True
+PREDICTION FAILED

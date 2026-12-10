@@ -1,0 +1,37 @@
+
+[spike] ideal a90 = 1.357
+   knn_raw     a90   1.963  eff 0.478 [0.415,0.558]
+   nn1_maxres  a90   1.781  eff 0.581 [0.495,0.702]
+   k10_maxres  a90   1.452  eff 0.874 [0.804,0.957]
+   k10_dist    a90   1.925  eff 0.497 [0.431,0.589]
+   rmf         a90   1.565  eff 0.752 [0.662,0.843]
+   plugin      a90   1.363  eff 0.992 [0.977,1.008]
+
+[level] ideal a90 = 0.157
+   knn_raw     a90   0.296  eff 0.281 [0.244,0.330]
+   nn1_maxres  a90   0.573  eff 0.075 [0.064,0.092]
+   k10_maxres  a90   0.494  eff 0.101 [0.090,0.113]
+   k10_dist    a90   0.293  eff 0.285 [0.249,0.337]
+   rmf         a90   0.201  eff 0.608 [0.541,0.696]
+   plugin      a90   0.159  eff 0.977 [0.953,1.003]
+
+[variance] ideal a90 = 1.255
+   knn_raw     a90   1.286  eff 0.797 [0.643,0.944]
+   nn1_maxres  a90   1.670  eff 0.145 [0.107,0.191]
+   k10_maxres  a90   1.520  eff 0.241 [0.177,0.311]
+   k10_dist    a90   1.288  eff 0.783 [0.655,0.936]
+   rmf         a90   1.385  eff 0.440 [0.327,0.560]
+   plugin      a90   1.258  eff 0.977 [0.951,1.000]
+
+[shape] ideal a90 = 0.137
+   knn_raw     a90   0.290  eff 0.223 [0.183,0.258]
+   nn1_maxres  a90   0.506  eff 0.073 [0.060,0.088]
+   k10_maxres  a90   0.442  eff 0.096 [0.074,0.116]
+   k10_dist    a90   0.290  eff 0.223 [0.184,0.261]
+   rmf         a90   0.268  eff 0.260 [0.214,0.305]
+   plugin      a90   0.139  eff 0.975 [0.934,1.007]
+
+== Predictions ==
+P1 nn1_maxres spike eff 0.581 in [0.35,0.60]: True
+P2 k10_maxres spike eff 0.874 >= 0.75: True
+P3 RMF >= 1.5x knn_raw on 2/4 types, RMF >= 0.5 on 2/4 types: False
