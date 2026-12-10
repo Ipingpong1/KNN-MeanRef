@@ -1,0 +1,18 @@
+duplicate rows (smoke-test files rerun by worker 1): 4 | max VUS-PR spread within duplicates: 0.00e+00
+ours n: 350 | published n: 350 | joined, both present: 350
+mean VUS-PR ours 0.6692 | published CSV 0.6692 | prereg target 0.6692 | abs diff of means 0.0000
+per-series |diff| VUS-PR: max 0.000002, mean 0.000000, n > 0.001: 0, n > 0.01: 0
+per-series |diff| AUC-PR: max 0.000005, n > 0.01: 0
+largest VUS-PR differences:
+                                                    n    vus_pr    VUS-PR       absdiff
+file                                                                                   
+176_MITDB_id_7_Medical_tr_6232_1st_6332.csv    650000  0.860547  0.860545  2.161168e-06
+223_LTDB_id_8_Medical_tr_4456_1st_4556.csv     100000  0.728162  0.728161  1.286703e-06
+184_SMD_id_7_Facility_tr_7119_1st_15849.csv     28479  0.602750  0.602751  6.070671e-07
+299_TODS_id_13_Synthetic_tr_500_1st_65.csv       5000  0.888471  0.888472  5.125861e-07
+175_MITDB_id_6_Medical_tr_27274_1st_27374.csv  650000  0.282482  0.282482  4.582182e-07
+177_MITDB_id_8_Medical_tr_17675_1st_17775.csv  650000  0.262765  0.262765  4.046906e-07
+172_MITDB_id_3_Medical_tr_27274_1st_27374.csv  650000  0.712842  0.712842  1.853285e-07
+218_LTDB_id_3_Medical_tr_500_1st_266.csv       100000  0.144752  0.144752  1.529442e-07
+detector seconds: total 965 (16.1 min), max 60 | published Time column total 5671
+STEP A: PASS (mean within 0.005 of 0.6692; per-series max abs diff reported above)

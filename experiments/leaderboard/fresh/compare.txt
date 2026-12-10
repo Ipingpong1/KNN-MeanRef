@@ -1,0 +1,12 @@
+rows old 350 fresh 350 same order True dups 0
+AUC-PR           max|diff| 4.441e-16  n>1e-6   0  mean old 0.5888040333 fresh 0.5888040333
+AUC-ROC          max|diff| 2.220e-16  n>1e-6   0  mean old 0.8661571876 fresh 0.8661571876
+VUS-PR           max|diff| 0.000e+00  n>1e-6   0  mean old 0.6410050658 fresh 0.6410050658
+VUS-ROC          max|diff| 3.331e-16  n>1e-6   0  mean old 0.8847837866 fresh 0.8847837866
+Standard-F1      max|diff| 0.000e+00  n>1e-6   0  mean old 0.6203675039 fresh 0.6203675039
+PA-F1            max|diff| 0.000e+00  n>1e-6   0  mean old 0.8024460071 fresh 0.8024460071
+Event-based-F1   max|diff| 0.000e+00  n>1e-6   0  mean old 0.7131629140 fresh 0.7131629140
+R-based-F1       max|diff| 0.000e+00  n>1e-6   0  mean old 0.5794429678 fresh 0.5794429678
+Affiliation-F    max|diff| 1.332e-15  n>1e-6   0  mean old 0.9254867043 fresh 0.9254867043
+all-zero metric rows in fresh (metric failure fallback): 0
+Time sum old 593 s fresh 268 s, max fresh 2.2 s

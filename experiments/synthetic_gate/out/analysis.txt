@@ -1,0 +1,99 @@
+detectors: ['sdiff', 'subknn_np', 'minirocket_knn', 'tsbad_subknn', 'tsbad_subpca', 'tsbad_iforest', 'tspulse'] | missing: []
+
+== Gate 0 ==
+sdiff           A/A AUC 0.497 PASS
+subknn_np       A/A AUC 0.504 PASS
+minirocket_knn  A/A AUC 0.483 PASS
+tsbad_subknn    A/A AUC 0.493 PASS
+tsbad_subpca    A/A AUC 0.480 PASS
+tsbad_iforest   A/A AUC 0.537 PASS
+tspulse         A/A AUC 0.485 PASS
+ideal AUC at the low strength (target 0.85-0.95): [np.float64(0.925), np.float64(0.872), np.float64(0.918), np.float64(0.908)] PASS
+GATE 0: PASS
+
+== Per cell: AUC, efficiency eta = (d_a / d_a_ideal)^2 with 95% bootstrap CI ==
+[level a=0.155] ideal AUC 0.925 (d_a 2.04)
+    sdiff           AUC 0.470  eta 0.000 [0.000,0.002]
+    subknn_np       AUC 0.587  eta 0.023 [0.004,0.056]
+    minirocket_knn  AUC 0.528  eta 0.002 [0.000,0.018]
+    tsbad_subknn    AUC 0.556  eta 0.009 [0.000,0.033]
+    tsbad_subpca    AUC 0.517  eta 0.001 [0.000,0.014]
+    tsbad_iforest   AUC 0.476  eta 0.000 [0.000,0.001]
+    tspulse         AUC 0.456  eta 0.000 [0.000,0.000]
+    plugin GLRT     AUC 0.919  eta 0.940  (reference: type-aware, background fit on train prefix; not a competitor)
+[level a=0.19] ideal AUC 0.981 (d_a 2.94)
+    sdiff           AUC 0.489  eta 0.000 [0.000,0.002]
+    subknn_np       AUC 0.635  eta 0.028 [0.011,0.050]
+    minirocket_knn  AUC 0.497  eta 0.000 [0.000,0.003]
+    tsbad_subknn    AUC 0.562  eta 0.006 [0.000,0.017]
+    tsbad_subpca    AUC 0.543  eta 0.003 [0.000,0.013]
+    tsbad_iforest   AUC 0.521  eta 0.001 [0.000,0.008]
+    tspulse         AUC 0.488  eta 0.000 [0.000,0.002]
+    plugin GLRT     AUC 0.981  eta 0.987  (reference: type-aware, background fit on train prefix; not a competitor)
+[shape a=0.135] ideal AUC 0.872 (d_a 1.60)
+    sdiff           AUC 0.501  eta 0.000 [0.000,0.011]
+    subknn_np       AUC 0.577  eta 0.029 [0.003,0.082]
+    minirocket_knn  AUC 0.473  eta 0.000 [0.000,0.002]
+    tsbad_subknn    AUC 0.673  eta 0.156 [0.084,0.273]
+    tsbad_subpca    AUC 0.425  eta 0.000 [0.000,0.000]
+    tsbad_iforest   AUC 0.461  eta 0.000 [0.000,0.001]
+    tspulse         AUC 0.504  eta 0.000 [0.000,0.014]
+    plugin GLRT     AUC 0.868  eta 0.971  (reference: type-aware, background fit on train prefix; not a competitor)
+[shape a=0.18] ideal AUC 0.973 (d_a 2.73)
+    sdiff           AUC 0.472  eta 0.000 [0.000,0.001]
+    subknn_np       AUC 0.593  eta 0.015 [0.003,0.036]
+    minirocket_knn  AUC 0.467  eta 0.000 [0.000,0.000]
+    tsbad_subknn    AUC 0.765  eta 0.140 [0.090,0.200]
+    tsbad_subpca    AUC 0.424  eta 0.000 [0.000,0.000]
+    tsbad_iforest   AUC 0.487  eta 0.000 [0.000,0.002]
+    tspulse         AUC 0.478  eta 0.000 [0.000,0.001]
+    plugin GLRT     AUC 0.972  eta 0.980  (reference: type-aware, background fit on train prefix; not a competitor)
+[spike a=1.35] ideal AUC 0.918 (d_a 1.97)
+    sdiff           AUC 0.712  eta 0.162 [0.097,0.242]
+    subknn_np       AUC 0.675  eta 0.106 [0.058,0.181]
+    minirocket_knn  AUC 0.641  eta 0.068 [0.029,0.126]
+    tsbad_subknn    AUC 0.643  eta 0.070 [0.033,0.128]
+    tsbad_subpca    AUC 0.510  eta 0.000 [0.000,0.011]
+    tsbad_iforest   AUC 0.494  eta 0.000 [0.000,0.005]
+    tspulse         AUC 0.594  eta 0.029 [0.007,0.064]
+    plugin GLRT     AUC 0.917  eta 0.988  (reference: type-aware, background fit on train prefix; not a competitor)
+[spike a=1.65] ideal AUC 0.977 (d_a 2.83)
+    sdiff           AUC 0.862  eta 0.297 [0.206,0.410]
+    subknn_np       AUC 0.811  eta 0.195 [0.130,0.281]
+    minirocket_knn  AUC 0.721  eta 0.086 [0.052,0.129]
+    tsbad_subknn    AUC 0.744  eta 0.108 [0.066,0.164]
+    tsbad_subpca    AUC 0.482  eta 0.000 [0.000,0.002]
+    tsbad_iforest   AUC 0.489  eta 0.000 [0.000,0.003]
+    tspulse         AUC 0.689  eta 0.061 [0.032,0.101]
+    plugin GLRT     AUC 0.977  eta 0.996  (reference: type-aware, background fit on train prefix; not a competitor)
+[variance a=1.24] ideal AUC 0.908 (d_a 1.88)
+    sdiff           AUC 0.608  eta 0.042 [0.014,0.090]
+    subknn_np       AUC 0.875  eta 0.754 [0.602,0.918]
+    minirocket_knn  AUC 0.670  eta 0.110 [0.056,0.181]
+    tsbad_subknn    AUC 0.846  eta 0.590 [0.481,0.723]
+    tsbad_subpca    AUC 0.425  eta 0.000 [0.000,0.000]
+    tsbad_iforest   AUC 0.587  eta 0.027 [0.005,0.065]
+    tspulse         AUC 0.808  eta 0.430 [0.312,0.565]
+    plugin GLRT     AUC 0.910  eta 1.017  (reference: type-aware, background fit on train prefix; not a competitor)
+[variance a=1.36] ideal AUC 0.990 (d_a 3.27)
+    sdiff           AUC 0.690  eta 0.046 [0.025,0.073]
+    subknn_np       AUC 0.961  eta 0.582 [0.484,0.698]
+    minirocket_knn  AUC 0.781  eta 0.113 [0.078,0.154]
+    tsbad_subknn    AUC 0.953  eta 0.521 [0.426,0.633]
+    tsbad_subpca    AUC 0.490  eta 0.000 [0.000,0.002]
+    tsbad_iforest   AUC 0.668  eta 0.035 [0.018,0.060]
+    tspulse         AUC 0.938  eta 0.442 [0.367,0.527]
+    plugin GLRT     AUC 0.989  eta 0.988  (reference: type-aware, background fit on train prefix; not a competitor)
+
+== Verdict (low strength, ideal AUC ~0.9) ==
+level     best subknn_np eta 0.023 (upper CI 0.056)
+shape     best tsbad_subknn eta 0.156 (upper CI 0.273)
+spike     best sdiff eta 0.162 (upper CI 0.242)
+variance  best subknn_np eta 0.754 (upper CI 0.918)
+level     eta(MiniRocket-kNN) - eta(TSPulse) = +0.002 CI [+0.000,+0.018]
+shape     eta(MiniRocket-kNN) - eta(TSPulse) = -0.000 CI [-0.013,+0.001]
+spike     eta(MiniRocket-kNN) - eta(TSPulse) = +0.038 CI [-0.007,+0.097]
+variance  eta(MiniRocket-kNN) - eta(TSPulse) = -0.320 CI [-0.451,-0.194]
+headroom types (best eta upper CI < 0.5): [np.str_('level'), np.str_('shape'), np.str_('spike')]
+types with significant MiniRocket-kNN vs TSPulse difference: [np.str_('variance')]
+VERDICT: ALIVE

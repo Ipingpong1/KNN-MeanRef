@@ -1,0 +1,59 @@
+series: 350 of 350 on the Eval list; missing: []
+
+== B0 reproduction (overnight arm U2, results/protocol.jsonl) ==
+overnight U2 mean VUS-PR on these series 0.6255 | B0 here 0.6255 | diff +0.00000 | max per-series |diff| 0.00e+00
+REPRODUCTION: PASS
+
+== Mean over series ==
+arm    VUS-PR   AUC-PR
+B0     0.6255   0.5750
+V1     0.6267   0.5709
+V2     0.6501   0.5803
+V3     0.6566   0.5938
+V4     0.6235   0.5971
+
+== Paired bootstrap over series (1000 draws): mean difference [95% CI] ==
+V1-B0 VUS-PR: +0.0012 [-0.0074, +0.0100]  (wins 158, losses 147)
+V1-B0 AUC-PR: -0.0041 [-0.0132, +0.0053]  (wins 163, losses 156)
+V2-B0 VUS-PR: +0.0246 [+0.0061, +0.0443]  (wins 161, losses 161)
+V2-B0 AUC-PR: +0.0054 [-0.0139, +0.0257]  (wins 149, losses 176)
+V3-B0 VUS-PR: +0.0310 [+0.0158, +0.0480]  (wins 160, losses 145)
+V3-B0 AUC-PR: +0.0188 [+0.0034, +0.0363]  (wins 147, losses 163)
+V4-B0 VUS-PR: -0.0021 [-0.0296, +0.0269]  (wins 98, losses 157)
+V4-B0 AUC-PR: +0.0221 [-0.0080, +0.0569]  (wins 106, losses 171)
+V3-V4 VUS-PR: +0.0331 [+0.0006, +0.0651]  (wins 186, losses 128)
+V3-V4 AUC-PR: -0.0033 [-0.0387, +0.0313]  (wins 181, losses 135)
+
+== Verdicts (VUS-PR) ==
+P4a (|V1 - B0| < 0.01): diff +0.0012 -> HOLDS
+P4b (V3 - B0 >= +0.01, CI excludes 0): diff +0.0310 [+0.0158, +0.0480] -> HOLDS
+
+== Descriptive ==
+series with MAD = 0 of the B0 point score: 8 | of the V2 point score: 10
+              n     B0     V1     V2     V3     V4
+src                                               
+CATSv2        1  0.339  0.331  0.339  0.336  0.343
+Daphnet       1  0.528  0.518  0.494  0.492  0.528
+Exathlon     30  0.904  0.871  0.835  0.884  0.811
+IOPS         15  0.437  0.437  0.436  0.438  0.475
+LTDB          8  0.628  0.572  0.599  0.623  0.465
+MGAB          8  0.345  0.515  0.498  0.486  0.345
+MITDB         7  0.710  0.680  0.725  0.717  0.438
+MSL           7  0.696  0.729  0.665  0.717  0.649
+NAB          23  0.577  0.575  0.593  0.598  0.490
+NEK           8  0.831  0.825  0.831  0.825  0.823
+OPPORTUNITY  27  0.092  0.100  0.087  0.091  0.809
+Power         1  0.065  0.068  0.080  0.078  0.075
+SED           2  0.663  0.665  0.724  0.721  0.062
+SMAP         17  0.913  0.918  0.912  0.922  0.760
+SMD          33  0.797  0.800  0.821  0.830  0.735
+SVDB         18  0.708  0.657  0.749  0.735  0.380
+SWaT          1  0.100  0.102  0.102  0.099  0.513
+Stock         8  0.823  0.824  0.827  0.828  0.993
+TAO           2  0.930  0.930  0.923  0.928  1.000
+TODS         13  0.768  0.772  0.774  0.771  0.788
+UCR          70  0.526  0.538  0.545  0.556  0.489
+WSD          20  0.642  0.655  0.714  0.717  0.635
+YAHOO        30  0.672  0.673  0.846  0.815  0.676
+
+detector seconds total 382, total incl. metrics 4396 (sum over 2 workers)

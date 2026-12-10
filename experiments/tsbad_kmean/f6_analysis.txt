@@ -1,0 +1,8 @@
+series: 350 of 350
+Sub_PCA: mean VUS-PR 0.4235 (failed runs as 0, as the official script does; 0 failed; mean over successful runs 0.4235) | AUC-PR 0.3744 | published leaderboard 0.42 | diff +0.0035 -> PASS
+    per-file published table (uni_mergedTable_VUS-PR.csv), 350 files in both: published mean 0.4234, ours 0.4235, max |diff| 4.61e-02, files with |diff| > 0.01: 7
+    detector+metric seconds: 971
+Sub_KNN: mean VUS-PR 0.3499 (failed runs as 0, as the official script does; 0 failed; mean over successful runs 0.3499) | AUC-PR 0.2723 | published leaderboard 0.35 | diff -0.0001 -> PASS
+    per-file published table (uni_mergedTable_VUS-PR.csv), 350 files in both: published mean 0.3501, ours 0.3499, max |diff| 2.16e-01, files with |diff| > 0.01: 7
+    detector+metric seconds: 12784
+F6: PASS

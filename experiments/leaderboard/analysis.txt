@@ -1,0 +1,119 @@
+
+== eval: 350 of 350 series; NaN counts per metric: {}
+Time              1.6950
+AUC-PR            0.5888
+AUC-ROC           0.8662
+VUS-PR            0.6410
+VUS-ROC           0.8848
+Standard-F1       0.6204
+PA-F1             0.8024
+Event-based-F1    0.7132
+R-based-F1        0.5794
+Affiliation-F     0.9255
+detector seconds total 593 (max 5.3) | metric seconds total 1960
+wrote <project>/ideal-observer-ad/leaderboard/../beat068/repo/benchmark_exp/leaderboard_results/Uni_KNN_MeanRef.csv (350, 11) | Syntropic CSV mean VUS-PR 0.6692, Affiliation-F NaNs in Syntropic CSV: 0
+
+== tune: 48 of 48 series; NaN counts per metric: {}
+Time              1.7084
+AUC-PR            0.5842
+AUC-ROC           0.8678
+VUS-PR            0.5981
+VUS-ROC           0.8880
+Standard-F1       0.6057
+PA-F1             0.7510
+Event-based-F1    0.7060
+R-based-F1        0.6198
+Affiliation-F     0.9243
+detector seconds total 82 (max 5.5) | metric seconds total 173
+
+== main vs pip (old run = tsbad_kmean/per_series.csv) ==
+all 350: VUS-PR main 0.6410 | pip 0.6566
+window changed (by max(sw,8)): n = 27 | V3 VUS-PR main 0.6302 | pip 0.8320 | diff -0.2018
+window same: n = 323 | main 0.6419 | pip 0.6419 | max |diff| 1.11e-16
+                                                         n  w_pip  sw_main  V3_pip  V3_main
+file                                                                                       
+002_NAB_id_2_WebService_tr_1500_1st_4106.csv          6000    125        5  0.6658   0.1758
+018_NAB_id_18_Facility_tr_500_1st_669.csv             1881    125        5  0.0933   0.1060
+022_NAB_id_22_Facility_tr_1007_1st_2980.csv           4031    125        4  0.9060   0.4165
+027_NAB_id_27_Facility_tr_757_1st_2582.csv            3031    125        5  0.9970   0.1977
+039_WSD_id_11_WebService_tr_1746_1st_1846.csv        18219    125        4  0.5421   0.6227
+040_WSD_id_12_WebService_tr_4559_1st_9714.csv        18236    125        5  0.9562   0.2735
+106_WSD_id_78_WebService_tr_3363_1st_3463.csv        18236    125        5  0.9079   0.7449
+139_WSD_id_111_WebService_tr_1701_1st_1801.csv       18381    125        4  0.5331   0.7059
+151_Stock_id_3_Finance_tr_500_1st_62.csv             10000    125        5  0.8610   0.3477
+162_Stock_id_14_Finance_tr_500_1st_4.csv             10000    125        5  0.9467   0.5542
+170_MITDB_id_1_Medical_tr_17675_1st_17775.csv       500000    301      125  0.7448   0.1800
+177_MITDB_id_8_Medical_tr_17675_1st_17775.csv       650000    301      125  0.7751   0.3595
+190_SMD_id_13_Facility_tr_7119_1st_15849.csv         28479    125        4  0.6973   0.5780
+263_IOPS_id_4_WebService_tr_3482_1st_3582.csv       149123    125        4  0.5840   0.5185
+272_IOPS_id_13_WebService_tr_3442_1st_3542.csv      149156    125        4  0.5118   0.5657
+277_NEK_id_1_WebService_tr_500_1st_17.csv             1073    125        4  0.9146   0.9429
+541_SMAP_id_11_Sensor_tr_1832_1st_5300.csv            7331    125        5  0.8395   0.2151
+603_YAHOO_id_53_Synthetic_tr_500_1st_893.csv          1421    125        4  1.0000   1.0000
+657_YAHOO_id_107_WebService_tr_500_1st_1260.csv       1440    125        4  1.0000   1.0000
+812_Exathlon_id_3_Facility_tr_10766_1st_12590.csv    43066    125        5  0.9999   0.9518
+815_Exathlon_id_6_Facility_tr_10766_1st_12590.csv    43066    125        5  0.9999   0.9518
+818_Exathlon_id_9_Facility_tr_11665_1st_13484.csv    46660    125        5  0.9929   0.9471
+819_Exathlon_id_10_Facility_tr_10766_1st_12590.csv   43066    125        5  0.9991   0.9494
+823_Exathlon_id_14_Facility_tr_10766_1st_12590.csv   43066    125        5  0.9990   0.9033
+833_Exathlon_id_24_Facility_tr_10766_1st_12590.csv   43066    125        5  0.9999   0.9518
+836_Exathlon_id_27_Facility_tr_10766_1st_12590.csv   43066    125        5  0.9999   0.9518
+841_Exathlon_id_32_Facility_tr_11663_1st_13482.csv   46655    125        5  0.9985   0.9039
+
+ours - Syntropic (paired, 350): -0.0282 [-0.0608, +0.0048] | wins 154 losses 176
+Uni_CHARM.csv 350 {'CHARM': np.float64(0.6776)}
+Uni_VERITY.csv 350 {'VUS-PR': np.float64(0.6061)}
+Uni_Time_RCD.csv 350 {'VUS-PR': np.float64(0.5224)}
+Uni_TimeRCD_MAFT.csv 350 {'VUS-PR': np.float64(0.5856)}
+Uni_AxonAD.csv 822 {}
+Uni_MMPAD.csv 350 {'VUS-PR': np.float64(0.4399)}
+Uni_TSPulse.csv 350 {}
+Uni_xLSTMAD.csv 350 {'VUS-PR': np.float64(0.3983)}
+Uni_StreamVAE.csv 350 {}
+CHARM_uni_mergedTable_VUS-PR.csv 350 {'CHARM_kNN': np.float64(0.6776), 'CHARM_ZS': np.float64(0.6062)}
+
+per source (ours / Syntropic):
+              n   ours    syn
+file                         
+CATSv2        1  0.336  0.309
+Daphnet       1  0.492  0.478
+Exathlon     30  0.868  0.966
+IOPS         15  0.438  0.522
+LTDB          8  0.623  0.523
+MGAB          8  0.486  0.191
+MITDB         7  0.577  0.454
+MSL           7  0.717  0.805
+NAB          23  0.521  0.588
+NEK           8  0.829  0.878
+OPPORTUNITY  27  0.091  0.717
+Power         1  0.078  0.135
+SED           2  0.721  0.950
+SMAP         17  0.886  0.886
+SMD          33  0.827  0.845
+SVDB         18  0.735  0.422
+SWaT          1  0.099  0.523
+Stock         8  0.715  0.628
+TAO           2  0.928  0.885
+TODS         13  0.771  0.778
+UCR          70  0.556  0.460
+WSD          20  0.688  0.627
+YAHOO        30  0.815  0.915
+
+== Tuning grid (48 series, VUS-PR), n = 48 ==
+kd5_kr20     0.6127
+kd10_kr20    0.6118
+kd10_kr10    0.5987
+kd5_kr10     0.5981
+kd5_kr5      0.5947
+kd10_kr5     0.5946
+submitted kd5_kr10 0.5981 | best kd5_kr20 0.6127 | gap 0.0145 | within 0.01: False
+grid (5,10) vs official tune run: max |diff| 0.00e+00
+
+== Five original arms on Tuning (main), n = 48 ==
+B0    0.5925
+V1    0.5751
+V2    0.5880
+V3    0.5981
+V4    0.5988
+AUC-PR: {'B0_aucpr': 0.5873, 'V1_aucpr': 0.5485, 'V2_aucpr': 0.5627, 'V3_aucpr': 0.5842, 'V4_aucpr': 0.618}
+V3 - B0 on Tuning: +0.0057 [-0.0064, +0.0204]
