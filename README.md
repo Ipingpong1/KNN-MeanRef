@@ -50,8 +50,6 @@ Details: [`docs/RESULTS_TSBAD.md`](docs/RESULTS_TSBAD.md).
 - On the 48 Tuning series D+R is not distinguishable from D (0.598 vs 0.593).
 - Scoring version: TSB-AD's `find_length_rank` differs between the pip release and `main` on 27 of 350 series
   (0.6566 vs 0.6410).
-- Fusing it with Syntropic did not help (pre-registered attempt failed on the Tuning list) even though the two win on
-  different series; and efficiency on our synthetic grid did not predict real leaderboard ranking.
 See [`docs/RESULTS_BEAT068.md`](docs/RESULTS_BEAT068.md) and [`docs/LITCHECK_AD.md`](docs/LITCHECK_AD.md).
 
 ## Repository layout
