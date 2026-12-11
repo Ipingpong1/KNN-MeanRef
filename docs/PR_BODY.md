@@ -1,6 +1,3 @@
-<!-- claude-projects-attribution: {"github_login":"Ipingpong1"} -->
-_Requested by **Matias** · [project thread](https://claude.ai/code/project/chan_01G8dC9nWQahqyZpcewYdPpS?thread=cmsg_01G8dC9nWQahqyZpcewYdPpS4Z3JL4shZsypsqHrqniAc9)_
-
 # Add KNN_MeanRef (TSB-AD-U)
 
 Adds `KNN_MeanRef`, a univariate, fully unsupervised detector, with its per-series results in
@@ -112,5 +109,3 @@ we have not separated the two effects.
 License: Apache-2.0. Contact: Matias Ortiz Diez, Courant Institute of Mathematical Sciences, New York University (mo2273@nyu.edu).
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-https://claude.ai/code/session_01GkKtPVEpHR1zsHXkeDDqBx
