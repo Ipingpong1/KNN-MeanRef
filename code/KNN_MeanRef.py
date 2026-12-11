@@ -21,7 +21,7 @@ min-max scaled.
 Series with more than max_windows windows use a stride > 1 so that at most
 max_windows windows are compared. One global configuration, nothing is fitted.
 
-Author: <AUTHOR NAME> (<CONTACT EMAIL>)
+Author: Matias Ortiz Diez, Courant Institute of Mathematical Sciences, New York University (mo2273@nyu.edu)
 License: Apache-2.0
 """
 import numpy as np

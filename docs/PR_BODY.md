@@ -1,4 +1,5 @@
-<!-- DRAFT, NOT POSTED. Text for a TSB-AD leaderboard PR: TSB-AD main 303dffb + the two patches in code/tsbad_patch/. Placeholders marked TODO(author). -->
+<!-- claude-projects-attribution: {"github_login":"Ipingpong1"} -->
+_Requested by **Matias** · [project thread](https://claude.ai/code/project/chan_01G8dC9nWQahqyZpcewYdPpS?thread=cmsg_01G8dC9nWQahqyZpcewYdPpS4Z3JL4shZsypsqHrqniAc9)_
 
 # Add KNN_MeanRef (TSB-AD-U)
 
@@ -29,9 +30,13 @@ Series with more than 20,000 windows use a stride above 1, so at most 20,000 win
 Each component alone on eval, scored with the earlier estimator (see the scoring note): D 0.6255, R 0.6501. We have not
 rescored the components alone on current `main`.
 
-**Related work.** D is a discord-style kNN on raw subsequences, close to `Sub_KNN` and the matrix profile, but
-without per-window z-normalisation and with the mean of the 5 nearest distances. The median/MAD fusion of two scores by
-max resembles the fusion in PaAno-PAI. TODO(author): add citations you want here.
+**Related work.** D is the classic kNN outlier score on raw subsequences: distance to the k-th nearest neighbour [3]
+or, as here, the mean over the k nearest [4], applied to sliding windows with the trivial-match exclusion of
+time-series discords and the matrix profile [5, 6]. It is close to `Sub_KNN` in TSB-AD [1], but without per-window
+z-normalisation and with the exclusion zone. R is our addition: averaging 10 neighbours before taking the residual
+lowers the noise of the reference window, which in our synthetic tests raised point-anomaly detection from about 0.58
+to 0.87 of a likelihood-ratio reference. Combining the two by the max of median/MAD robust z-scores is a standard
+label-free normalisation, not taken from a specific method. VUS-PR is from [2].
 
 ## How it was developed
 
@@ -71,7 +76,7 @@ From a fresh clone of `main` (303dffb) with this PR's branch checked out, in a n
 
 ```bash
 git clone https://github.com/TheDatumOrg/TSB-AD.git && cd TSB-AD
-git fetch <fork-url> knn-meanref && git checkout FETCH_HEAD   # TODO: fork URL once pushed
+git fetch https://github.com/Ipingpong1/TSB-AD.git knn-meanref && git checkout FETCH_HEAD
 conda create -p ../env python=3.11 && conda activate ../env
 pip install -r requirements.txt
 pip install -e .
@@ -95,4 +100,17 @@ pip release the same detector scores 0.6566. The two estimators return a differe
 on the other 323 the per-series scores are identical. The period sets both the detector's window and the VUS buffer, and
 we have not separated the two effects.
 
-License: Apache-2.0. Contact: TODO(author): name, affiliation, email.
+## References
+
+1. Q. Liu and J. Paparrizos. The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark. NeurIPS 2024 Datasets and Benchmarks.
+2. J. Paparrizos, P. Boniol, T. Palpanas, R. S. Tsay, A. Elmore, M. J. Franklin. Volume Under the Surface: A New Accuracy Evaluation Measure for Time-Series Anomaly Detection. PVLDB 15(11), 2022.
+3. S. Ramaswamy, R. Rastogi, K. Shim. Efficient Algorithms for Mining Outliers from Large Data Sets. SIGMOD 2000.
+4. F. Angiulli and C. Pizzuti. Fast Outlier Detection in High Dimensional Spaces. PKDD 2002.
+5. E. Keogh, J. Lin, A. Fu. HOT SAX: Efficiently Finding the Most Unusual Time Series Subsequence. ICDM 2005.
+6. C.-C. M. Yeh et al. Matrix Profile I: All Pairs Similarity Joins for Time Series. ICDM 2016.
+
+License: Apache-2.0. Contact: Matias Ortiz Diez, Courant Institute of Mathematical Sciences, New York University (mo2273@nyu.edu).
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01GkKtPVEpHR1zsHXkeDDqBx
